@@ -1,0 +1,1 @@
+The following changes have been made to PoshSec for the 0.2 release.
