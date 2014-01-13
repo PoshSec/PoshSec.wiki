@@ -1,6 +1,5 @@
 ### Current Branch Structure
 * PoshSec - Current Main Branch
-* 0.2.0 - Release 0.2.0
 * 0.1.5 - Release 0.1.5
 * 0.1.0 - Release 0.1.0
 * Testing - Testing branch. Updated when development is done for upcoming release
