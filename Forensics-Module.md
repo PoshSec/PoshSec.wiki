@@ -34,6 +34,7 @@ The Forensics Module contains the following scripts:
 
 
 **Tools**
+
 Some of the scripts use external tools to function.  For example, Get-MemImage was written to use winpmem to acquire a memory capture but can also be used with any command line memory tool. 
 Winpmem is located at http://code.google.com/p/volatility/downloads/list **rename binary to winpmem.exe ***
 
@@ -49,9 +50,13 @@ Offline Data
 	
 
 **Getting Started**
+
 The first script to use is Set-ForensicsConfig.  This sets the location for all script results to be placed and tells the scripts where to look for tools used to copy data.
+
 Dest = directory to put results
+
 Tools = tools directory
+
 
 **Output**
 
