@@ -1,5 +1,7 @@
 Welcome to the PoshSec wiki!
 
+Current Version: 1.0
+
 To get started with PoshSec, please see the [Getting Started with PoshSec](https://github.com/PoshSec/PoshSec/wiki/Getting-Started-with-PoshSec) page.
 
 Some other resources to help you with PoshSec:
