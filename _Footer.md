@@ -1,1 +1,1 @@
-[www.poshsec.com](http://www.poshsec.com)
+Current Release Version: 1.0 - [www.poshsec.com](http://www.poshsec.com) - [team@poshsec.com](mailto:team@poshsec.com)
