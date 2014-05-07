@@ -2,9 +2,9 @@ For all contributors and future contributors to PoshSec, We ask that you follow 
 
 * Avoid Write-Host at all costs. You should output custom objects instead. Please read:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[http://blogs.technet.com/b/heyscriptingguy/archive/2011/05/19/create-custom-objects-in-your-powershell-script.aspx](http://blogs.technet.com/b/heyscriptingguy/archive/2011/05/19/create-custom-objects-in-your-powershell-script.aspx)
+ * [http://blogs.technet.com/b/heyscriptingguy/archive/2011/05/19/create-custom-objects-in-your-powershell-script.aspx](http://blogs.technet.com/b/heyscriptingguy/archive/2011/05/19/create-custom-objects-in-your-powershell-script.aspx)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[http://technet.microsoft.com/en-us/library/ff730946.aspx](http://technet.microsoft.com/en-us/library/ff730946.aspx)
+  * [http://technet.microsoft.com/en-us/library/ff730946.aspx](http://technet.microsoft.com/en-us/library/ff730946.aspx)
 
 * If you want to display relevant debugging information to the screen, use Write-Verbose. The user can always just tack on '-Verbose'.
 
