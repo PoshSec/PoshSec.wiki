@@ -1,5 +1,3 @@
-# Getting Started with PoshSec #
-
 1. Download Module
 2. Unblock .zip file
 3. Navigate to %userprofile%\Documents
