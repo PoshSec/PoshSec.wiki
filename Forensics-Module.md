@@ -1,36 +1,21 @@
 The Forensics Module contains the following scripts:
 
-•	Get-RegistryHives
-
-•	Get-VolatileData
-
-•	Get-VolatileandNVData
-
-•	Get-MemImage
-
-•	Get-NonVolatileData
-
-•	Get-UserInfo
-
-•	Get-LogOnInfo
-
-•	Get-CurrentControlSet
-
-•	Get-SIDAD
-
-•	Get-SID
-
-•	Get-AllForensicData
-
-•	Get-SystemUptime
-
-•	Set-ForensicsConfig
-
-•	Get-ProcessOwner
-
-•	Get-NetStat
-
-•	Get-SecBrowserHelperObjects
+* Get-RegistryHives
+* Get-VolatileData
+* Get-VolatileandNVData
+* Get-MemImage
+* Get-NonVolatileData
+* Get-UserInfo
+* Get-LogOnInfo
+* Get-CurrentControlSet
+* Get-SIDAD
+* Get-SID
+* Get-AllForensicData
+* Get-SystemUptime
+* Set-ForensicsConfig
+* Get-ProcessOwner
+* Get-NetStat
+* Get-SecBrowserHelperObjects
 
 
 **Tools**
