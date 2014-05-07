@@ -1,6 +1,4 @@
-###Script Style Guide
-
-For all contributors and future contributors to PoshSec, We ask that you follow this style guide when writing your scripts/modules.
+For all contributors and future contributors to PoshSec, We ask that you follow this guide when writing your scripts/modules.
 
 * Avoid Write-Host at all costs. You should output custom objects instead. Please read:
 
@@ -26,7 +24,9 @@ For all contributors and future contributors to PoshSec, We ask that you follow 
 
 * Use positional parameters and make parameters mandatory when it makes sense to do so. For example, I'm looking for something like the following:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Parameter(Position = 0, Mandatory = $True)]
+```PowerShell
+[Parameter(Position = 0, Mandatory = $True)]
+```
 
 * Don't use any aliases unless it makes sense for receiving pipeline input. They make code more difficult to read for people who are unfamiliar with a particular alias.
 
