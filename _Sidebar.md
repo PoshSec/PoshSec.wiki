@@ -1,7 +1,6 @@
 * [Home](https://github.com/PoshSec/PoshSec/wiki)
 * [Getting Started](https://github.com/PoshSec/PoshSec/wiki/Getting-Started-with-PoshSec)
 * [PoshSec Modules](https://github.com/PoshSec/PoshSec/wiki/PoshSec-Modules)
- * [Forensics Module](https://github.com/PoshSec/PoshSec/wiki/Forensics-Module)
 * [Developing for PoshSec](https://github.com/PoshSec/PoshSec/wiki/Developing-for-PoshSec)
  * [Branches](https://github.com/PoshSec/PoshSec/wiki/Branches)
  * [Coding Standards](https://github.com/PoshSec/PoshSec/wiki/Coding-Standards)
