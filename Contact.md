@@ -5,4 +5,3 @@ Have questions, comments or feedback that doesn't fit in an issue? Here are a fe
 * Twitter: [@PoshSec](http://twitter.com/poshsec)
 * Twitter Hashtag: #PoshSec
 * IRC: #PoshSec on FreeNode.net
-* Mailing List: [PoshSec Mailing List](https://groups.google.com/forum/#!forum/poshsec)
