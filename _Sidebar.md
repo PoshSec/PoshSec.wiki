@@ -4,6 +4,5 @@
 * [Developing for PoshSec](https://github.com/PoshSec/PoshSec/wiki/Developing-for-PoshSec)
  * [Branches](https://github.com/PoshSec/PoshSec/wiki/Branches)
  * [Coding Standards](https://github.com/PoshSec/PoshSec/wiki/Coding-Standards)
- * [Style](https://github.com/PoshSec/PoshSec/wiki/Style)
 * [License](https://github.com/PoshSec/PoshSec/wiki/License)
 * [Contact](https://github.com/PoshSec/PoshSec/wiki/Contact)
